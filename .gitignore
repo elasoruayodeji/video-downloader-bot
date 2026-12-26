@@ -1,0 +1,7 @@
+.env
+video-bot/.env
+video-bot/.venv/
+video-bot/__pycache__/
+video-bot/tmp/
+video-bot/state/
+*.log
